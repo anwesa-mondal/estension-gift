@@ -1,0 +1,18 @@
+# Environment variables and config
+.env
+config.js
+
+# Node.js dependencies (popup folder)
+popup/node_modules/
+popup/package-lock.json
+
+# Next.js build outputs (popup folder)
+popup/.next/
+popup/tsconfig.tsbuildinfo
+
+# Empty assets folder
+assets/
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,66 @@
+{
+  "manifest_version": 3,
+  "name": "Anwesa's Love",
+  "version": "1.0",
+  "description": "Motivational messages from your Rai during placements ❤️",
+  "permissions": [
+    "notifications",
+    "alarms",
+    "storage",
+    "tabs",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://api.groq.com/*",
+    "http://*/*",
+    "https://*/*",
+    "file:///*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/out/popup.html",
+    "default_title": "From Anwesa, With Love",
+    "default_icon": {
+      "16": "icons/icon16.svg",
+      "32": "icons/icon32.svg",
+      "48": "icons/icon48.svg",
+      "128": "icons/icon128.svg"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.svg",
+    "32": "icons/icon32.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "character_animations/character_smile1.png",
+        "character_animations/character_smile2.png", 
+        "character_animations/character_shocked.png",
+        "character_animations/character_sad.png",
+        "character_animations/character_happy.png",
+        "character_animations/character_normal.png",
+        "character_animations/character_studying.png",
+        "character_animations/character_studying_smiling.png",
+        "character_animations/character_sleepy.png",
+        "character_animations/character_wakes.png",
+        "icons/icon48.svg",
+        "icons/icon32.svg",
+        "icons/icon16.svg"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
